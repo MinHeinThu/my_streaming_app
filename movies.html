@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movies - Anime World</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container header-content">
+        <div class="logo">Anime <span>World</span></div>
+        <nav class="desktop-nav">
+          <a href="index.html">Home</a>
+          <a href="movies.html" class="active">Movies</a>
+          <a href="tv_series.html">TV Series</a>
+          <a href="popular.html">Most Popular</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn search-trigger">
+            <i class="fas fa-search"></i>
+          </button>
+          <a href="#" class="login-btn">Login</a>
+          <button class="icon-btn mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-search-bar hidden">
+        <input type="text" placeholder="Search anime..." />
+      </div>
+    </header>
+
+    <div class="mobile-nav-overlay hidden">
+      <div class="mobile-nav-content">
+        <button class="close-menu-btn"><i class="fas fa-times"></i></button>
+        <a href="index.html">Home</a>
+        <a href="movies.html" class="active">Movies</a>
+        <a href="browse.html?category=tv">TV Series</a>
+        <a href="browse.html?category=popular">Most Popular</a>
+      </div>
+    </div>
+
+    <main class="container">
+      <section class="movies-section">
+        <h2 class="section-title"><span>#</span> Movies</h2>
+        <div class="movies-grid">
+          <!-- Card 1 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img
+                src="movies_img/grave_of_the_fireflies.png"
+                alt="Grave of the Fireflies"
+              />
+            </div>
+            <div class="card-info">
+              <h3>Grave of the Fireflies</h3>
+              <div class="movie-meta">1h 29m</div>
+              <p class="description">
+                A devastating meditation on the human cost of war, this animated
+                tale follows Seita (Tsutomu Tatsumi), a teenager charged with
+                the care of his younger sister, Setsuko (Ayano Shiraishi), after
+                an American firebombing during World War II separates the two
+                children from their parents.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img
+                src="movies_img/howl's_moving_castle.png"
+                alt="Howl's Moving Castle"
+              />
+            </div>
+            <div class="card-info">
+              <h3>Howl's Moving Castle</h3>
+              <div class="movie-meta">1h 59m</div>
+              <p class="description">
+                When an unconfident young woman is cursed with an old body by a
+                spiteful witch, her only chance of breaking the spell lies with
+                a self-indulgent yet insecure young wizard and his companions in
+                his legged, walking castle.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img
+                src="movies_img/my_negighbor_totoro.png"
+                alt="My Neighbor Totoro"
+              />
+            </div>
+            <div class="card-info">
+              <h3>My Neighbor Totoro</h3>
+              <div class="movie-meta">1h 26m</div>
+              <p class="description">
+                When two girls move to the country to be near their ailing
+                mother, they have adventures with the wondrous forest spirits
+                who live nearby.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="movies_img/ponyo.png" alt="Ponyo" />
+            </div>
+            <div class="card-info">
+              <h3>Ponyo</h3>
+              <div class="movie-meta">1h 41m</div>
+              <p class="description">
+                A five-year-old boy develops a relationship with Ponyo, a young
+                goldfish princess who wants to become a human after falling in
+                love with him.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="movies_img/pritited_away.png" alt="Spirited Away" />
+            </div>
+            <div class="card-info">
+              <h3>Spirited Away</h3>
+              <div class="movie-meta">2h 5m</div>
+              <p class="description">
+                During her family's move to the suburbs, a sullen 10-year-old
+                girl wanders into a world ruled by gods, witches, and spirits,
+                and where humans are changed into beasts.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 6 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="movies_img/suzurme.png" alt="Suzume" />
+            </div>
+            <div class="card-info">
+              <h3>Suzume</h3>
+              <div class="movie-meta">2h 2m</div>
+              <p class="description">
+                A modern action-adventure road story where a 17-year-old girl
+                named Suzume helps a mysterious young man close doors from the
+                other side that are releasing disasters all over in Japan.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 7 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img
+                src="movies_img/the_boy_and_the_heron.png"
+                alt="The Boy and the Heron"
+              />
+            </div>
+            <div class="card-info">
+              <h3>The Boy and the Heron</h3>
+              <div class="movie-meta">2h 4m</div>
+              <p class="description">
+                In the wake of his mother's death and his father's remarriage, a
+                headstrong boy named Mahito moves to a rural estate where he
+                encounters a gray heron and enters a fantastic world shared by
+                the living and the dead.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 8 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img
+                src="movies_img/the_tale_of_the_princess_kaguya.png"
+                alt="The Tale of the Princess Kaguya"
+              />
+            </div>
+            <div class="card-info">
+              <h3>The Tale of the Princess Kaguya</h3>
+              <div class="movie-meta">2h 17m</div>
+              <p class="description">
+                Found inside a shining stalk of bamboo by an old bamboo cutter
+                and his wife, a tiny girl grows rapidly into an exquisite young
+                lady. The mysterious young princess enthralls all who encounter
+                her, but ultimately she must confront her fate.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 9 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img
+                src="movies_img/whisper_of_the_heart.png"
+                alt="Whisper of the Heart"
+              />
+            </div>
+            <div class="card-info">
+              <h3>Whisper of the Heart</h3>
+              <div class="movie-meta">1h 51m</div>
+              <p class="description">
+                A love story between a girl who loves reading books, and a boy
+                who has previously checked out all of the library books she
+                chooses.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>

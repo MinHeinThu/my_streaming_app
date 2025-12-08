@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Most Popular - Anime World</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container header-content">
+        <div class="logo">Anime <span>World</span></div>
+        <nav class="desktop-nav">
+          <a href="index.html">Home</a>
+          <a href="movies.html">Movies</a>
+          <a href="tv_series.html">TV Series</a>
+          <a href="popular.html" class="active">Most Popular</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn search-trigger">
+            <i class="fas fa-search"></i>
+          </button>
+          <a href="#" class="login-btn">Login</a>
+          <button class="icon-btn mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-search-bar hidden">
+        <input type="text" placeholder="Search anime..." />
+      </div>
+    </header>
+
+    <div class="mobile-nav-overlay hidden">
+      <div class="mobile-nav-content">
+        <button class="close-menu-btn"><i class="fas fa-times"></i></button>
+        <a href="index.html">Home</a>
+        <a href="movies.html">Movies</a>
+        <a href="tv_series.html">TV Series</a>
+        <a href="popular.html" class="active">Most Popular</a>
+      </div>
+    </div>
+
+    <main class="container">
+      <section class="movies-section">
+        <h2 class="section-title"><span>#</span> Most Popular</h2>
+        <div class="movies-grid">
+          <!-- Card 1 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="tv_series/onepiece.png" alt="One Piece" />
+            </div>
+            <div class="card-info">
+              <h3>One Piece</h3>
+              <div class="movie-meta">TV Series • Ongoing</div>
+              <p class="description">
+                Monkey D. Luffy refuses to let anyone or anything stand in the
+                way of his quest to become the king of all pirates. The greatest
+                adventure of all time!
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="tv_series/aot.png" alt="Attack on Titan" />
+            </div>
+            <div class="card-info">
+              <h3>Attack on Titan</h3>
+              <div class="movie-meta">TV Series • Completed</div>
+              <p class="description">
+                Eren Jaeger vows to cleanse the earth of the giant humanoid
+                Titans that have brought humanity to the brink of extinction.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="img/demon-salyer.png" alt="Demon Slayer" />
+            </div>
+            <div class="card-info">
+              <h3>Demon Slayer</h3>
+              <div class="movie-meta">TV Series • Ongoing</div>
+              <p class="description">
+                Tanjiro Kamado joins the Demon Slayer Corps to find a remedy to
+                turn his sister, Nezuko, back into a human after she is
+                demonized.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="img/jujutus.png" alt="Jujutsu Kaisen" />
+            </div>
+            <div class="card-info">
+              <h3>Jujutsu Kaisen</h3>
+              <div class="movie-meta">TV Series • Ongoing</div>
+              <p class="description">
+                Yuji Itadori swallows a cursed talisman - the finger of a demon
+                - and becomes cursed himself.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="tv_series/naruto2.png" alt="Naruto Shippuden" />
+            </div>
+            <div class="card-info">
+              <h3>Naruto Shippuden</h3>
+              <div class="movie-meta">TV Series • Completed</div>
+              <p class="description">
+                Naruto Uzumaki searches for recognition without giving up on his
+                dream of becoming the Hokage.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 6 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="movies_img/suzurme.png" alt="Suzume" />
+            </div>
+            <div class="card-info">
+              <h3>Suzume</h3>
+              <div class="movie-meta">Movie • 2h 2m</div>
+              <p class="description">
+                A modern action-adventure road story where a 17-year-old girl
+                named Suzume helps a mysterious young man close doors from the
+                other side.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 7 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="tv_series/dragonball_z.png" alt="Dragon Ball Z" />
+            </div>
+            <div class="card-info">
+              <h3>Dragon Ball Z</h3>
+              <div class="movie-meta">TV Series • Completed</div>
+              <p class="description">
+                The adventures of Goku who, along with his companions, defends
+                the Earth against villains ranging from aliens to androids.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 8 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="tv_series/chainsaw_man.png" alt="Chainsaw Man" />
+            </div>
+            <div class="card-info">
+              <h3>Chainsaw Man</h3>
+              <div class="movie-meta">TV Series • Ongoing</div>
+              <p class="description">
+                Denji is a teenage boy living with a Chainsaw Devil named
+                Pochita. Due to the debt his father left behind, he has been
+                living a rock-bottom life.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 9 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="img/bleach2.png" alt="Bleach: TYBW" />
+            </div>
+            <div class="card-info">
+              <h3>Bleach: TYBW</h3>
+              <div class="movie-meta">TV Series • Ongoing</div>
+              <p class="description">
+                The peace is suddenly broken when warning sirens blare through
+                the Soul Society. Residents are disappearing without a trace and
+                nobody knows who's behind it.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>

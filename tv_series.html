@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TV Series - Anime World</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container header-content">
+        <div class="logo">Anime <span>World</span></div>
+        <nav class="desktop-nav">
+          <a href="index.html">Home</a>
+          <a href="movies.html">Movies</a>
+          <a href="tv_series.html" class="active">TV Series</a>
+          <a href="popular.html">Most Popular</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn search-trigger">
+            <i class="fas fa-search"></i>
+          </button>
+          <a href="#" class="login-btn">Login</a>
+          <button class="icon-btn mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-search-bar hidden">
+        <input type="text" placeholder="Search anime..." />
+      </div>
+    </header>
+
+    <div class="mobile-nav-overlay hidden">
+      <div class="mobile-nav-content">
+        <button class="close-menu-btn"><i class="fas fa-times"></i></button>
+        <a href="index.html">Home</a>
+        <a href="movies.html">Movies</a>
+        <a href="tv_series.html" class="active">TV Series</a>
+        <a href="browse.html?category=popular">Most Popular</a>
+      </div>
+    </div>
+
+    <main class="container">
+      <section class="movies-section">
+        <h2 class="section-title"><span>#</span> TV Series</h2>
+        <div class="movies-grid">
+          <!-- Card 1 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="tv_series/aot.png" alt="Attack on Titan" />
+            </div>
+            <div class="card-info">
+              <h3>Attack on Titan</h3>
+              <div class="movie-meta">4 Seasons</div>
+              <p class="description">
+                After his hometown is destroyed and his mother is killed, young
+                Eren Jaeger vows to cleanse the earth of the giant humanoid
+                Titans that have brought humanity to the brink of extinction.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="tv_series/black_clover.png" alt="Black Clover" />
+            </div>
+            <div class="card-info">
+              <h3>Black Clover</h3>
+              <div class="movie-meta">170 Episodes</div>
+              <p class="description">
+                Asta and Yuno were abandoned together at the same church and
+                have been inseparable since. As children, they promised that
+                they would compete against each other to see who would become
+                the next Emperor Magus.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="tv_series/chainsaw_man.png" alt="Chainsaw Man" />
+            </div>
+            <div class="card-info">
+              <h3>Chainsaw Man</h3>
+              <div class="movie-meta">12 Episodes</div>
+              <p class="description">
+                Denji has a simple dream—to live a happy and peaceful life,
+                spending time with a girl he likes. This is a far cry from
+                reality, however, as Denji is forced by the yakuza into killing
+                devils in order to pay off his crushing debts.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="tv_series/dragonball_z.png" alt="Dragon Ball Z" />
+            </div>
+            <div class="card-info">
+              <h3>Dragon Ball Z</h3>
+              <div class="movie-meta">291 Episodes</div>
+              <p class="description">
+                After learning that he is from another planet, a warrior named
+                Goku and his friends defend the Earth from an onslaught of
+                extraterrestrial enemies.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="tv_series/hajime_no_ippo.png" alt="Hajime no Ippo" />
+            </div>
+            <div class="card-info">
+              <h3>Hajime no Ippo</h3>
+              <div class="movie-meta">75 Episodes</div>
+              <p class="description">
+                Ippo Makunouchi was a reserved, quiet high school student who
+                was often bullied. One day, after being rescued by a boxer named
+                Mamoru Takamura, he begins his journey in the world of boxing.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 6 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="tv_series/naruto2.png" alt="Naruto Shippuden" />
+            </div>
+            <div class="card-info">
+              <h3>Naruto Shippuden</h3>
+              <div class="movie-meta">500 Episodes</div>
+              <p class="description">
+                Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who
+                constantly searches for approval and recognition, as well as to
+                become Hokage, who is acknowledged as the leader and strongest
+                of all ninja in the village.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 7 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="tv_series/onepiece.png" alt="One Piece" />
+            </div>
+            <div class="card-info">
+              <h3>One Piece</h3>
+              <div class="movie-meta">1000+ Episodes</div>
+              <p class="description">
+                Monkey D. Luffy refuses to let anyone or anything stand in the
+                way of his quest to become the king of all pirates. With a
+                course charted for the treacherous waters of the Grand Line and
+                beyond, this is one captain who'll never drop anchor until he's
+                claimed the greatest treasure on Earth: the Legendary One Piece!
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 8 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="tv_series/tokyo_ghoul.png" alt="Tokyo Ghoul" />
+            </div>
+            <div class="card-info">
+              <h3>Tokyo Ghoul</h3>
+              <div class="movie-meta">12 Episodes</div>
+              <p class="description">
+                A college student is attacked by a ghoul, a superpowered human
+                who feeds on human flesh. He survives, but has become part ghoul
+                and becomes a fugitive on the run.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+          <!-- Card 9 -->
+          <div class="anime-card vertical">
+            <div class="card-image">
+              <img src="tv_series/vinland_saga.png" alt="Vinland Saga" />
+            </div>
+            <div class="card-info">
+              <h3>Vinland Saga</h3>
+              <div class="movie-meta">24 Episodes</div>
+              <p class="description">
+                Thorfinn pursues a journey with his father's killer in order to
+                take revenge, and end his life in a duel as an honorable warrior
+                and pay homage to his father.
+              </p>
+              <button class="play-btn">
+                <i class="fas fa-play"></i> Play Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>

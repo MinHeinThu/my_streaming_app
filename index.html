@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anime World</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container header-content">
+        <div class="logo">Anime <span>World</span></div>
+        <nav class="desktop-nav">
+          <a href="index.html" class="active">Home</a>
+          <a href="movies.html">Movies</a>
+          <a href="tv_series.html">TV Series</a>
+          <a href="popular.html">Most Popular</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn search-trigger">
+            <i class="fas fa-search"></i>
+          </button>
+          <a href="#" class="login-btn">Login</a>
+          <button class="icon-btn mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-search-bar hidden">
+        <input type="text" placeholder="Search anime..." />
+      </div>
+    </header>
+
+    <div class="mobile-nav-overlay hidden">
+      <div class="mobile-nav-content">
+        <button class="close-menu-btn"><i class="fas fa-times"></i></button>
+        <a href="index.html" class="active">Home</a>
+        <a href="movies.html">Movies</a>
+        <a href="browse.html?category=tv">TV Series</a>
+        <a href="browse.html?category=popular">Most Popular</a>
+      </div>
+    </div>
+
+    <main class="container">
+      <section class="trending-section">
+        <h2 class="section-title"><span>#</span> Trending</h2>
+        <div class="trending-grid">
+          <!-- Card 1: One Piece -->
+          <div class="anime-card horizontal">
+            <div class="card-image">
+              <img src="img/onepiece.png" alt="One Piece" />
+              <div class="rank">1</div>
+            </div>
+            <div class="card-info">
+              <h3>One Piece</h3>
+              <p class="description">
+                Monkey D. Luffy, a carefree pirate with a rubber body and an
+                unstoppable drive to explore the seas...
+              </p>
+            </div>
+          </div>
+          <!-- Card 2: Naruto -->
+          <div class="anime-card horizontal">
+            <div class="card-image">
+              <img src="img/naruto.png" alt="Naruto" />
+              <div class="rank">2</div>
+            </div>
+            <div class="card-info">
+              <h3>Naruto</h3>
+              <p class="description">
+                Naruto tells the journey of Naruto Uzumaki, an energetic and
+                determined ninja who dreams of becoming Hokage
+              </p>
+            </div>
+          </div>
+          <!-- Card 3: Hajime no Ippo -->
+          <div class="anime-card horizontal">
+            <div class="card-image">
+              <img src="img/ippo.png" alt="Hajime no Ippo" />
+              <div class="rank">3</div>
+            </div>
+            <div class="card-info">
+              <h3>Hajime no Ippo</h3>
+              <p class="description">
+                Hajime no Ippo follows Ippo Makunouchi, a shy high-school
+                student who discovers boxing after being saved from bullies...
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="recommendations-section">
+        <h2 class="section-title"><span>#</span> Recommendations</h2>
+        <div class="carousel-container">
+          <button class="carousel-btn prev-btn">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <div class="carousel-track-container">
+            <ul class="carousel-track">
+              <li class="carousel-slide current-slide">
+                <img src="img/bleach2.png" alt="Bleach" class="banner-img" />
+                <div class="banner-overlay">
+                  <div class="banner-content">
+                    <h3 class="banner-title">Bleach</h3>
+                    <div class="banner-meta">
+                      <span class="meta-item"
+                        ><i class="far fa-calendar"></i> Dec 7, 2026</span
+                      >
+                      <span class="meta-item"
+                        ><i class="fas fa-play-circle"></i> TV</span
+                      >
+                      <span class="meta-item"
+                        ><i class="far fa-clock"></i> 24m</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-slide">
+                <img
+                  src="img/demon-salyer.png"
+                  alt="Demon Slayer"
+                  class="banner-img"
+                />
+                <div class="banner-overlay">
+                  <div class="banner-content">
+                    <h3 class="banner-title">Demon Slayer</h3>
+                    <div class="banner-meta">
+                      <span class="meta-item"
+                        ><i class="far fa-calendar"></i> 2024</span
+                      >
+                      <span class="meta-item"
+                        ><i class="fas fa-play-circle"></i> TV</span
+                      >
+                      <span class="meta-item"
+                        ><i class="far fa-clock"></i> 24m</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-slide">
+                <img
+                  src="img/jujutus.png"
+                  alt="Jujutsu Kaisen"
+                  class="banner-img"
+                />
+                <div class="banner-overlay">
+                  <div class="banner-content">
+                    <h3 class="banner-title">Jujutsu Kaisen</h3>
+                    <div class="banner-meta">
+                      <span class="meta-item"
+                        ><i class="far fa-calendar"></i> 2023</span
+                      >
+                      <span class="meta-item"
+                        ><i class="fas fa-play-circle"></i> TV</span
+                      >
+                      <span class="meta-item"
+                        ><i class="far fa-clock"></i> 24m</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-slide">
+                <img
+                  src="img/onepiece.png"
+                  alt="One Piece"
+                  class="banner-img"
+                />
+                <div class="banner-overlay">
+                  <div class="banner-content">
+                    <h3 class="banner-title">One Piece</h3>
+                    <div class="banner-meta">
+                      <span class="meta-item"
+                        ><i class="far fa-calendar"></i> Ongoing</span
+                      >
+                      <span class="meta-item"
+                        ><i class="fas fa-play-circle"></i> TV</span
+                      >
+                      <span class="meta-item"
+                        ><i class="far fa-clock"></i> 24m</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="carousel-slide">
+                <img
+                  src="tv_series/aot.png"
+                  alt="Attack on Titan"
+                  class="banner-img"
+                />
+                <div class="banner-overlay">
+                  <div class="banner-content">
+                    <h3 class="banner-title">Attack on Titan</h3>
+                    <div class="banner-meta">
+                      <span class="meta-item"
+                        ><i class="far fa-calendar"></i> Completed</span
+                      >
+                      <span class="meta-item"
+                        ><i class="fas fa-play-circle"></i> TV</span
+                      >
+                      <span class="meta-item"
+                        ><i class="far fa-clock"></i> 24m</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <button class="carousel-btn next-btn">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </section>
+
+      <section class="genres-section mobile-only">
+        <h2 class="section-title"><span>#</span> Genres</h2>
+        <div class="genres-grid">
+          <a href="#" class="genre-pill">Action</a>
+          <a href="#" class="genre-pill">Isekai</a>
+          <a href="#" class="genre-pill">Comedy</a>
+          <a href="#" class="genre-pill">Adventure</a>
+          <a href="#" class="genre-pill">Magic</a>
+          <a href="#" class="genre-pill">kids</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>
